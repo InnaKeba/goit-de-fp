@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+*.csv
+*.parquet
+part1_streaming/checkpoints/
+part2_batch_datalake/data/
+logs/
+spark-warehouse/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
